@@ -29,6 +29,13 @@ Your feedback is always welcome and will help improve future releases.
 
 ## Gallery
 
+| Héritage | Sellerie |
+| :---: | :---: |
+| <img src="./heritage.gif" width="248" alt="Héritage with an ivory dial and an orange second hand"> | <img src="./sellerie.gif" width="248" alt="Sellerie with stacked white digits on orange leather"> |
+| [**↓ Download Héritage (.iwf)**](https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/heritage.iwf) | [**↓ Download Sellerie (.iwf)**](https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/sellerie.iwf) |
+
+**Héritage** pairs an ivory dial with shaded hands and an orange second hand. **Sellerie** shows the time in white over a stitched leather pattern. Both display steps, distance and battery level. The previews use sample data, with time sped up on Sellerie. Both files have been checked in software. On-watch testing is pending.
+
 | Tangerine V2 | Neon Shift |
 | :---: | :---: |
 | <img src="./tangerine.gif" width="248" alt="Tangerine V2 with orange hours, date and blinking red dot"> | <img src="./neon-shift.gif" width="248" alt="Neon Shift with white hours, gray seconds and a lime battery gauge"> |
@@ -41,7 +48,7 @@ Your feedback is always welcome and will help improve future releases.
 | <img src="./pulse-v2.gif" width="248" alt="Pulse V2 with a blinking separator, dot-matrix calendar and daily stats"> | <img src="./azimut-s.gif" width="248" alt="Azimut S with a red instrument panel and an animated seconds hand"> | <img src="./classic-maya.gif" width="248" alt="Classic Maya with two rotating scales and four corner gauges"> |
 | [**↓ Download Pulse V2 (.iwf)**](https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/pulse-v2.iwf) | [**↓ Download Azimut S (.iwf)**](https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/azimut-s.iwf) | [**↓ Download Classic Maya (.iwf)**](https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/classic-maya.iwf) |
 
-The GIFs show sample readings. All five designs use 24-hour time. Pulse V2 and Azimut S use French weekday labels. Steps, heart rate and distance depend on the data available from your watch. The dotted bars on Pulse V2 are decorative.
+The GIFs show sample readings. The digital designs use 24-hour time. Pulse V2 and Azimut S use French weekday labels. Steps, heart rate and distance depend on the data available from your watch. The dotted bars on Pulse V2 are decorative.
 
 ### Classic Maya
 
@@ -74,4 +81,5 @@ If something looks wrong, [open an issue](https://github.com/billyllid/realme-wa
 I’d also love to hear which face you wear most and what you’d change about it.
 
 **Billal** · [@billyllid](https://github.com/billyllid)
+
 
