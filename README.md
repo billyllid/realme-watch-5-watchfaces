@@ -29,12 +29,23 @@ Your feedback is always welcome and will help improve future releases.
 
 ## Gallery
 
-| Pulse V2 | Azimut S |
-| :---: | :---: |
-| <img src="./pulse-v2.gif" width="285" alt="Pulse V2 with a blinking separator, dot-matrix calendar and daily stats"> | <img src="./azimut-s.gif" width="285" alt="Azimut S with a red instrument panel and an animated seconds hand"> |
-| [**↓ Download Pulse V2 (.iwf)**](https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/pulse-v2.iwf) | [**↓ Download Azimut S (.iwf)**](https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/azimut-s.iwf) |
+| Pulse V2 | Azimut S | Classic Maya |
+| :---: | :---: | :---: |
+| <img src="./pulse-v2.gif" width="248" alt="Pulse V2 with a blinking separator, dot-matrix calendar and daily stats"> | <img src="./azimut-s.gif" width="248" alt="Azimut S with a red instrument panel and an animated seconds hand"> | <img src="./classic-maya.gif" width="248" alt="Classic Maya with two rotating scales and four corner gauges"> |
+| [**↓ Download Pulse V2 (.iwf)**](https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/pulse-v2.iwf) | [**↓ Download Azimut S (.iwf)**](https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/azimut-s.iwf) | [**↓ Download Classic Maya (.iwf)**](https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/classic-maya.iwf) |
 
-The GIFs show sample readings. Both faces use French weekday labels and are designed for 24-hour time. Steps, heart rate and distance depend on the data available from your watch. The dotted bars on Pulse V2 are decorative.
+The GIFs show sample readings. All three designs use 24-hour time. Pulse V2 and Azimut S use French weekday labels. Steps, heart rate and distance depend on the data available from your watch. The dotted bars on Pulse V2 are decorative.
+
+### Classic Maya
+
+The large digits show the hour. Read the minutes and seconds in the window on the right. The inner scale tracks minutes and the outer scale tracks seconds.
+
+| Position | Left | Right |
+| --- | --- | --- |
+| Top | Calories | Active minutes |
+| Bottom | Steps | Battery level (%) |
+
+**Device testing pending.** The arcs use native watch widgets. The watch controls progress against activity goals. The battery arc and rotating scales may work differently across firmware versions. The numbers use separate widgets. The animated preview simulates readings and does not verify sensor synchronization.
 
 ## Installation
 
