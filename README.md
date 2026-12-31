@@ -29,12 +29,17 @@ Your feedback is always welcome and will help improve future releases.
 
 ## Gallery
 
-**✓ Tested on Realme Watch 5** — I tested all seven watch faces on my own Realme Watch 5, and they all worked as expected.
+I tested seven designs on my Realme Watch 5. **Ivory Duo is a new beta** and still needs on-watch testing.
 
-[Browse the collection](https://billyllid.github.io/realme-watch-5-watchfaces/index.html?v=7-tested#gallery) · [Voir la galerie en français](https://billyllid.github.io/realme-watch-5-watchfaces/fr.html?v=7-tested#gallery)
+[Browse the collection](https://billyllid.github.io/realme-watch-5-watchfaces/index.html?v=8-duo#gallery) · [Voir la galerie en français](https://billyllid.github.io/realme-watch-5-watchfaces/fr.html?v=8-duo#gallery)
 
 <table>
 <tr>
+<td align="center" width="33%">
+<strong>Ivory Duo · Beta</strong><br><br>
+<a href="./ivory-duo.gif"><img src="./ivory-duo.gif" width="220" alt="Noir OLED on the left and Ivory on the right, with a red second hand"></a><br><br>
+<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/noir-oled.iwf"><strong>↓ Noir OLED</strong></a> &nbsp;·&nbsp; <a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/ivory.iwf"><strong>↓ Ivory</strong></a>
+</td>
 <td align="center" width="33%">
 <strong>Héritage</strong><br><br>
 <a href="./heritage.gif"><img src="./heritage.gif" width="220" alt="Héritage with an ivory dial and an orange second hand"></a><br><br>
@@ -45,13 +50,13 @@ Your feedback is always welcome and will help improve future releases.
 <a href="./sellerie.gif"><img src="./sellerie.gif" width="220" alt="Sellerie with stacked white digits on orange leather"></a><br><br>
 <a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/sellerie.iwf"><strong>↓ Download .iwf</strong></a>
 </td>
+</tr>
+<tr>
 <td align="center" width="33%">
 <strong>Tangerine V2</strong><br><br>
 <a href="./tangerine.gif"><img src="./tangerine.gif" width="220" alt="Tangerine V2 with orange hours, date and blinking red dot"></a><br><br>
 <a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/tangerine.iwf"><strong>↓ Download .iwf</strong></a>
 </td>
-</tr>
-<tr>
 <td align="center" width="33%">
 <strong>Neon Shift</strong><br><br>
 <a href="./neon-shift.gif"><img src="./neon-shift.gif" width="220" alt="Neon Shift with white hours, gray seconds and a lime battery gauge"></a><br><br>
@@ -62,26 +67,27 @@ Your feedback is always welcome and will help improve future releases.
 <a href="./pulse-v2.gif"><img src="./pulse-v2.gif" width="220" alt="Pulse V2 with a blinking separator, dot-matrix calendar and daily stats"></a><br><br>
 <a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/pulse-v2.iwf"><strong>↓ Download .iwf</strong></a>
 </td>
+</tr>
+<tr>
 <td align="center" width="33%">
 <strong>Azimut S</strong><br><br>
 <a href="./azimut-s.gif"><img src="./azimut-s.gif" width="220" alt="Azimut S with a red instrument panel and an animated seconds hand"></a><br><br>
 <a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/azimut-s.iwf"><strong>↓ Download .iwf</strong></a>
 </td>
-</tr>
-<tr>
-<td align="center" colspan="3">
+<td align="center" width="33%">
 <strong>Classic Maya</strong><br><br>
 <a href="./classic-maya.gif"><img src="./classic-maya.gif" width="220" alt="Classic Maya with two rotating scales and four corner gauges"></a><br><br>
 <a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/classic-maya.iwf"><strong>↓ Download .iwf</strong></a>
 </td>
+<td align="center" width="33%"><p align="center"><strong>What should I design next?</strong><br><br>
+Share a sketch, a colour palette<br>or the features you’d like to see.<br><br>
+<a href="https://github.com/billyllid/realme-watch-5-watchfaces/issues/new"><strong>Suggest a watch face ↗</strong></a></p></td>
 </tr>
 </table>
 
-<p align="center"><strong>What should I design next?</strong><br><br>
-Share a sketch, a colour palette<br>or the features you’d like to see.<br><br>
-<a href="https://github.com/billyllid/realme-watch-5-watchfaces/issues/new"><strong>Suggest a watch face ↗</strong></a></p>
-
 ### Preview notes
+
+**Ivory Duo · Interactive beta** pairs two independent downloads in one preview. Choose Noir OLED (left) or Ivory (right) for a full-screen dial. Each version displays a French weekday, steps, distance and battery level. Try tapping the cloud for Weather or the arrow for Compass. Both icons are fixed. The shortcuts are experimental and may depend on firmware. The GIF shows simulated readings. Both files have passed software checks only.
 
 **Héritage** pairs an ivory dial with shaded hands and an orange second hand. **Sellerie** shows the time in white over a stitched leather pattern. Both display steps, distance and battery level. The previews use sample data, with time sped up on Sellerie.
 
@@ -120,3 +126,4 @@ If something looks wrong, [open an issue](https://github.com/billyllid/realme-wa
 I’d also love to hear which face you wear most and what you’d change about it.
 
 **Billal** · [@billyllid](https://github.com/billyllid)
+
