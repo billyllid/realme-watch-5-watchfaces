@@ -2,7 +2,27 @@
 
 **GTX10 · 390 × 450 px · IWF**  |  [Installation](#installation) · [Tools](#tools) · [Feedback](#feedback)
 
-I couldn’t find the watch face I wanted for my Realme Watch 5, so I started making my own. Pulse V2 puts my daily stats in a dot-matrix display. Azimut S takes its cues from aircraft instruments, with a red dial and a small seconds hand.
+## About the project
+
+Finding custom watch faces for the Realme Watch 5 has always been a challenge for me. Most of the options I could find were limited to the official collection available through the Realme Link app.
+
+As someone who enjoys customization and design, I decided to take the initiative and create my own watch faces, drawing inspiration from designs found on other smartwatch brands and adapting them to the Realme Watch 5.
+
+What started as a personal project has now become something I want to share with everyone who enjoys customizing their smartwatch and is looking for alternatives to the official watch faces.
+
+My goal is to gradually build a community around this project, where we can share ideas, discover new designs, exchange feedback and expand the customization possibilities of the Realme Watch 5 together.
+
+### 💡 Suggestions & Community
+
+Have a watch face design you would love to see on your Realme Watch 5?
+
+Feel free to share screenshots, design references, ideas or suggestions. I’ll do my best to recreate or reinterpret some of your favorite designs and share them here with the community.
+
+Your feedback is always welcome and will help improve future releases.
+
+**Let's build a collection together.**
+
+[💬 Share your ideas & suggestions](https://github.com/billyllid/realme-watch-5-watchfaces/issues/new) · [⭐ Support the project](https://github.com/billyllid/realme-watch-5-watchfaces)
 
 > [!WARNING]
 > **Unofficial watch faces. Install at your own risk.** I’ve tried custom faces on my own Realme Watch 5, but results can vary with firmware and settings. An incompatible file or an interrupted transfer could cause display problems, freeze your watch or damage it. Check your model and keep a built-in face available. This independent project is not affiliated with realme.
