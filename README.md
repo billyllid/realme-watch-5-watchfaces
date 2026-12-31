@@ -29,12 +29,19 @@ Your feedback is always welcome and will help improve future releases.
 
 ## Gallery
 
+| Tangerine V2 | Neon Shift |
+| :---: | :---: |
+| <img src="./tangerine.gif" width="248" alt="Tangerine V2 with orange hours, date and blinking red dot"> | <img src="./neon-shift.gif" width="248" alt="Neon Shift with white hours, gray seconds and a lime battery gauge"> |
+| [**↓ Download Tangerine V2 (.iwf)**](https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/tangerine.iwf) | [**↓ Download Neon Shift (.iwf)**](https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/neon-shift.iwf) |
+
+**Tangerine V2** shows the date in DD/MM format with a French weekday. A small red dot blinks every other second. **Neon Shift** shows seconds above minutes on the right and a battery gauge below. Both designs have been checked in software. On-watch testing is pending.
+
 | Pulse V2 | Azimut S | Classic Maya |
 | :---: | :---: | :---: |
 | <img src="./pulse-v2.gif" width="248" alt="Pulse V2 with a blinking separator, dot-matrix calendar and daily stats"> | <img src="./azimut-s.gif" width="248" alt="Azimut S with a red instrument panel and an animated seconds hand"> | <img src="./classic-maya.gif" width="248" alt="Classic Maya with two rotating scales and four corner gauges"> |
 | [**↓ Download Pulse V2 (.iwf)**](https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/pulse-v2.iwf) | [**↓ Download Azimut S (.iwf)**](https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/azimut-s.iwf) | [**↓ Download Classic Maya (.iwf)**](https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/classic-maya.iwf) |
 
-The GIFs show sample readings. All three designs use 24-hour time. Pulse V2 and Azimut S use French weekday labels. Steps, heart rate and distance depend on the data available from your watch. The dotted bars on Pulse V2 are decorative.
+The GIFs show sample readings. All five designs use 24-hour time. Pulse V2 and Azimut S use French weekday labels. Steps, heart rate and distance depend on the data available from your watch. The dotted bars on Pulse V2 are decorative.
 
 ### Classic Maya
 
@@ -67,3 +74,4 @@ If something looks wrong, [open an issue](https://github.com/billyllid/realme-wa
 I’d also love to hear which face you wear most and what you’d change about it.
 
 **Billal** · [@billyllid](https://github.com/billyllid)
+
