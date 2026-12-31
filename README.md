@@ -25,68 +25,67 @@ Your feedback is always welcome and will help improve future releases.
 [💬 Share your ideas & suggestions](https://github.com/billyllid/realme-watch-5-watchfaces/issues/new) · [⭐ Support the project](https://github.com/billyllid/realme-watch-5-watchfaces)
 
 > [!WARNING]
-> **Unofficial watch faces. Install at your own risk.** I’ve tried custom faces on my own Realme Watch 5, but results can vary with firmware and settings. An incompatible file or an interrupted transfer could cause display problems, freeze your watch or damage it. Check your model and keep a built-in face available. This independent project is not affiliated with realme.
+> **Unofficial watch faces. Install at your own risk.** Results can vary with firmware and settings. An incompatible file or an interrupted transfer could cause display problems, freeze your watch or damage it. Check your model and keep a built-in face available. This independent project is not affiliated with realme.
 
 ## Gallery
 
-[Browse the collection](https://billyllid.github.io/realme-watch-5-watchfaces/index.html?v=7#gallery) · [Voir la galerie en français](https://billyllid.github.io/realme-watch-5-watchfaces/fr.html?v=7#gallery)
+**✓ Tested on Realme Watch 5** — I tested all seven watch faces on my own Realme Watch 5, and they all worked as expected.
+
+[Browse the collection](https://billyllid.github.io/realme-watch-5-watchfaces/index.html?v=7-tested#gallery) · [Voir la galerie en français](https://billyllid.github.io/realme-watch-5-watchfaces/fr.html?v=7-tested#gallery)
 
 <table>
 <tr>
-<td align="center" width="50%">
+<td align="center" width="33%">
 <strong>Héritage</strong><br><br>
-<a href="./heritage.gif"><img src="./heritage.gif" width="248" alt="Héritage with an ivory dial and an orange second hand"></a><br><br>
-<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/heritage.iwf"><strong>↓ Download Héritage (.iwf)</strong></a>
+<a href="./heritage.gif"><img src="./heritage.gif" width="220" alt="Héritage with an ivory dial and an orange second hand"></a><br><br>
+<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/heritage.iwf"><strong>↓ Download .iwf</strong></a>
 </td>
-<td align="center" width="50%">
+<td align="center" width="33%">
 <strong>Sellerie</strong><br><br>
-<a href="./sellerie.gif"><img src="./sellerie.gif" width="248" alt="Sellerie with stacked white digits on orange leather"></a><br><br>
-<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/sellerie.iwf"><strong>↓ Download Sellerie (.iwf)</strong></a>
+<a href="./sellerie.gif"><img src="./sellerie.gif" width="220" alt="Sellerie with stacked white digits on orange leather"></a><br><br>
+<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/sellerie.iwf"><strong>↓ Download .iwf</strong></a>
 </td>
-</tr>
-<tr>
-<td align="center" width="50%">
+<td align="center" width="33%">
 <strong>Tangerine V2</strong><br><br>
-<a href="./tangerine.gif"><img src="./tangerine.gif" width="248" alt="Tangerine V2 with orange hours, date and blinking red dot"></a><br><br>
-<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/tangerine.iwf"><strong>↓ Download Tangerine V2 (.iwf)</strong></a>
+<a href="./tangerine.gif"><img src="./tangerine.gif" width="220" alt="Tangerine V2 with orange hours, date and blinking red dot"></a><br><br>
+<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/tangerine.iwf"><strong>↓ Download .iwf</strong></a>
 </td>
-<td align="center" width="50%">
+</tr>
+<tr>
+<td align="center" width="33%">
 <strong>Neon Shift</strong><br><br>
-<a href="./neon-shift.gif"><img src="./neon-shift.gif" width="248" alt="Neon Shift with white hours, gray seconds and a lime battery gauge"></a><br><br>
-<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/neon-shift.iwf"><strong>↓ Download Neon Shift (.iwf)</strong></a>
+<a href="./neon-shift.gif"><img src="./neon-shift.gif" width="220" alt="Neon Shift with white hours, gray seconds and a lime battery gauge"></a><br><br>
+<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/neon-shift.iwf"><strong>↓ Download .iwf</strong></a>
 </td>
-</tr>
-<tr>
-<td align="center" width="50%">
+<td align="center" width="33%">
 <strong>Pulse V2</strong><br><br>
-<a href="./pulse-v2.gif"><img src="./pulse-v2.gif" width="248" alt="Pulse V2 with a blinking separator, dot-matrix calendar and daily stats"></a><br><br>
-<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/pulse-v2.iwf"><strong>↓ Download Pulse V2 (.iwf)</strong></a>
+<a href="./pulse-v2.gif"><img src="./pulse-v2.gif" width="220" alt="Pulse V2 with a blinking separator, dot-matrix calendar and daily stats"></a><br><br>
+<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/pulse-v2.iwf"><strong>↓ Download .iwf</strong></a>
 </td>
-<td align="center" width="50%">
+<td align="center" width="33%">
 <strong>Azimut S</strong><br><br>
-<a href="./azimut-s.gif"><img src="./azimut-s.gif" width="248" alt="Azimut S with a red instrument panel and an animated seconds hand"></a><br><br>
-<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/azimut-s.iwf"><strong>↓ Download Azimut S (.iwf)</strong></a>
+<a href="./azimut-s.gif"><img src="./azimut-s.gif" width="220" alt="Azimut S with a red instrument panel and an animated seconds hand"></a><br><br>
+<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/azimut-s.iwf"><strong>↓ Download .iwf</strong></a>
 </td>
 </tr>
 <tr>
-<td align="center" width="50%">
+<td align="center" colspan="3">
 <strong>Classic Maya</strong><br><br>
-<a href="./classic-maya.gif"><img src="./classic-maya.gif" width="248" alt="Classic Maya with two rotating scales and four corner gauges"></a><br><br>
-<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/classic-maya.iwf"><strong>↓ Download Classic Maya (.iwf)</strong></a>
-</td>
-<td align="center" width="50%">
-<strong>What should I design next?</strong><br><br>
-Share a sketch, a colour palette<br>or the features you’d like to see.<br><br>
-<a href="https://github.com/billyllid/realme-watch-5-watchfaces/issues/new"><strong>Suggest a watch face ↗</strong></a>
+<a href="./classic-maya.gif"><img src="./classic-maya.gif" width="220" alt="Classic Maya with two rotating scales and four corner gauges"></a><br><br>
+<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/classic-maya.iwf"><strong>↓ Download .iwf</strong></a>
 </td>
 </tr>
 </table>
 
+<p align="center"><strong>What should I design next?</strong><br><br>
+Share a sketch, a colour palette<br>or the features you’d like to see.<br><br>
+<a href="https://github.com/billyllid/realme-watch-5-watchfaces/issues/new"><strong>Suggest a watch face ↗</strong></a></p>
+
 ### Preview notes
 
-**Héritage** pairs an ivory dial with shaded hands and an orange second hand. **Sellerie** shows the time in white over a stitched leather pattern. Both display steps, distance and battery level. The previews use sample data, with time sped up on Sellerie. Both files have been checked in software. On-watch testing is pending.
+**Héritage** pairs an ivory dial with shaded hands and an orange second hand. **Sellerie** shows the time in white over a stitched leather pattern. Both display steps, distance and battery level. The previews use sample data, with time sped up on Sellerie.
 
-**Tangerine V2** shows the date in DD/MM format with a French weekday. A small red dot blinks every other second. **Neon Shift** shows seconds above minutes on the right and a battery gauge below. Both designs have been checked in software. On-watch testing is pending.
+**Tangerine V2** shows the date in DD/MM format with a French weekday. A small red dot blinks every other second. **Neon Shift** shows seconds above minutes on the right and a battery gauge below.
 
 The GIFs show sample readings. The digital designs use 24-hour time. Pulse V2 and Azimut S use French weekday labels. Steps, heart rate and distance depend on the data available from your watch. The dotted bars on Pulse V2 are decorative.
 
@@ -99,7 +98,7 @@ The large digits show the hour. Read the minutes and seconds in the window on th
 | Top | Calories | Active minutes |
 | Bottom | Steps | Battery level (%) |
 
-**Device testing pending.** The arcs use native watch widgets. The watch controls progress against activity goals. The battery arc and rotating scales may work differently across firmware versions. The numbers use separate widgets. The animated preview simulates readings and does not verify sensor synchronization.
+The arcs use native watch widgets. The watch controls progress against activity goals. The battery arc and rotating scales may work differently across firmware versions. The numbers use separate widgets. The animated preview simulates readings and does not verify sensor synchronization.
 
 ## Installation
 
