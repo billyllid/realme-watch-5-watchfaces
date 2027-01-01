@@ -29,12 +29,17 @@ Your feedback is always welcome and will help improve future releases.
 
 ## Gallery
 
-I tested seven designs on my Realme Watch 5. **RW5 Design and Ivory Duo are experimental.** The new shortcuts still need testing on the watch.
+I tested seven designs on my Realme Watch 5. **Filament V2.3, RW5 Design and Ivory Duo are experimental.** The new shortcuts still need testing on the watch.
 
-[Browse the collection](https://billyllid.github.io/realme-watch-5-watchfaces/index.html?v=18-dot#gallery) · [Voir la galerie en français](https://billyllid.github.io/realme-watch-5-watchfaces/fr.html?v=18-dot#gallery)
+[Browse the collection](https://billyllid.github.io/realme-watch-5-watchfaces/index.html?v=19-filament#gallery) · [Voir la galerie en français](https://billyllid.github.io/realme-watch-5-watchfaces/fr.html?v=19-filament#gallery)
 
 <table>
 <tr>
+<td align="center" width="25%" valign="top">
+<strong>Filament V2.3 · Beta</strong><br><br>
+<a href="./previews/filament-v2-3.gif"><img src="./previews/filament-v2-3.gif" width="174" alt="Amber coils light up in sequence. The top filament shows the battery level."></a><br><br>
+<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/watchfaces/filament-v2-3.iwf"><strong>↓ Animated</strong></a> · <a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/watchfaces/ember-v2-3.iwf"><strong>↓ Static</strong></a>
+</td>
 <td align="center" width="25%" valign="top">
 <strong>RW5 Dot Pulse · Beta</strong><br><br>
 <a href="./previews/rw5-dot-pulse.gif"><img src="./previews/rw5-dot-pulse.gif" width="174" alt="Matrix time with seconds, heart rate and battery and calorie rings"></a><br><br>
@@ -50,13 +55,13 @@ I tested seven designs on my Realme Watch 5. **RW5 Design and Ivory Duo are expe
 <a href="./previews/rw5-dot-control.gif"><img src="./previews/rw5-dot-control.gif" width="174" alt="Matrix clock with a ten-second gauge, distance and activity"></a><br><br>
 <a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/watchfaces/rw5-dot-control.iwf"><strong>↓ Download .iwf</strong></a>
 </td>
+</tr>
+<tr>
 <td align="center" width="25%" valign="top">
 <strong>RW5 Orbit</strong><br><br>
 <a href="./previews/rw5-orbit.gif"><img src="./previews/rw5-orbit.gif" width="174" alt="Elliptical artwork, a battery ring and seven weekday dots"></a><br><br>
 <a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/watchfaces/rw5-orbit.iwf"><strong>↓ Download .iwf</strong></a>
 </td>
-</tr>
-<tr>
 <td align="center" width="25%" valign="top">
 <strong>RW5 Block</strong><br><br>
 <a href="./previews/rw5-block.gif"><img src="./previews/rw5-block.gif" width="174" alt="Oversized digits and a seconds badge"></a><br><br>
@@ -72,13 +77,13 @@ I tested seven designs on my Realme Watch 5. **RW5 Design and Ivory Duo are expe
 <a href="./previews/rw5-triple-dot.gif"><img src="./previews/rw5-triple-dot.gif" width="174" alt="Three dials show hours, minutes and seconds"></a><br><br>
 <a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/watchfaces/rw5-triple-dot.iwf"><strong>↓ Download .iwf</strong></a>
 </td>
+</tr>
+<tr>
 <td align="center" width="25%" valign="top">
 <strong>RW5 Dot Grid</strong><br><br>
 <a href="./previews/rw5-dot-grid.gif"><img src="./previews/rw5-dot-grid.gif" width="174" alt="Three fixed dots have moving hands"></a><br><br>
 <a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/watchfaces/rw5-dot-grid.iwf"><strong>↓ Download .iwf</strong></a>
 </td>
-</tr>
-<tr>
 <td align="center" width="25%" valign="top">
 <strong>RW5 Circuit</strong><br><br>
 <a href="./previews/rw5-circuit.gif"><img src="./previews/rw5-circuit.gif" width="174" alt="The bottom bars show steps, calories and battery"></a><br><br>
@@ -94,13 +99,13 @@ I tested seven designs on my Realme Watch 5. **RW5 Design and Ivory Duo are expe
 <a href="./previews/ivory-duo.gif"><img src="./previews/ivory-duo.gif" width="174" alt="Noir OLED on the left and Ivory on the right, with a red second hand"></a><br><br>
 <a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/watchfaces/noir-oled.iwf"><strong>↓ Noir OLED</strong></a> &nbsp;·&nbsp; <a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/watchfaces/ivory.iwf"><strong>↓ Ivory</strong></a>
 </td>
+</tr>
+<tr>
 <td align="center" width="25%" valign="top">
 <strong>Héritage</strong><br><br>
 <a href="./previews/heritage.gif"><img src="./previews/heritage.gif" width="174" alt="Héritage with an ivory dial and an orange second hand"></a><br><br>
 <a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/watchfaces/heritage.iwf"><strong>↓ Download .iwf</strong></a>
 </td>
-</tr>
-<tr>
 <td align="center" width="25%" valign="top">
 <strong>Sellerie</strong><br><br>
 <a href="./previews/sellerie.gif"><img src="./previews/sellerie.gif" width="174" alt="Sellerie with stacked white digits on orange leather"></a><br><br>
@@ -116,14 +121,13 @@ I tested seven designs on my Realme Watch 5. **RW5 Design and Ivory Duo are expe
 <a href="./previews/neon-shift.gif"><img src="./previews/neon-shift.gif" width="174" alt="Neon Shift with white hours, gray seconds and a lime battery gauge"></a><br><br>
 <a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/watchfaces/neon-shift.iwf"><strong>↓ Download .iwf</strong></a>
 </td>
+</tr>
+<tr>
 <td align="center" width="25%" valign="top">
 <strong>Pulse V2</strong><br><br>
 <a href="./previews/pulse-v2.gif"><img src="./previews/pulse-v2.gif" width="174" alt="Pulse V2 with a blinking separator, dot-matrix calendar and daily stats"></a><br><br>
 <a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/watchfaces/pulse-v2.iwf"><strong>↓ Download .iwf</strong></a>
 </td>
-</tr>
-<tr>
-<td></td>
 <td align="center" width="25%" valign="top">
 <strong>Azimut S</strong><br><br>
 <a href="./previews/azimut-s.gif"><img src="./previews/azimut-s.gif" width="174" alt="Azimut S with a red instrument panel and an animated seconds hand"></a><br><br>
