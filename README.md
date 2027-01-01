@@ -31,9 +31,26 @@ Your feedback is always welcome and will help improve future releases.
 
 I tested seven designs on my Realme Watch 5. **RW5 Design and Ivory Duo are experimental.** The new shortcuts still need testing on the watch.
 
-[Browse the collection](https://billyllid.github.io/realme-watch-5-watchfaces/index.html?v=15-rw5#gallery) · [Voir la galerie en français](https://billyllid.github.io/realme-watch-5-watchfaces/fr.html?v=15-rw5#gallery)
+[Browse the collection](https://billyllid.github.io/realme-watch-5-watchfaces/index.html?v=18-dot#gallery) · [Voir la galerie en français](https://billyllid.github.io/realme-watch-5-watchfaces/fr.html?v=18-dot#gallery)
 
 <table>
+<tr>
+<td align="center" width="33%">
+<strong>RW5 Dot Pulse · Beta</strong><br><br>
+<a href="./rw5-dot-pulse.gif"><img src="./rw5-dot-pulse.gif" width="220" alt="Matrix time with seconds, heart rate and battery and calorie rings"></a><br><br>
+<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/rw5-dot-pulse.iwf"><strong>↓ Download .iwf</strong></a>
+</td>
+<td align="center" width="33%">
+<strong>RW5 Dot Weather · Beta</strong><br><br>
+<a href="./rw5-dot-weather.gif"><img src="./rw5-dot-weather.gif" width="220" alt="Local weather, time and activity"></a><br><br>
+<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/rw5-dot-weather.iwf"><strong>↓ Download .iwf</strong></a>
+</td>
+<td align="center" width="33%">
+<strong>RW5 Dot Control · Beta</strong><br><br>
+<a href="./rw5-dot-control.gif"><img src="./rw5-dot-control.gif" width="220" alt="Matrix clock with a ten-second gauge, distance and activity"></a><br><br>
+<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/rw5-dot-control.iwf"><strong>↓ Download .iwf</strong></a>
+</td>
+</tr>
 <tr>
 <td align="center" width="33%">
 <strong>RW5 Orbit</strong><br><br>
@@ -125,6 +142,14 @@ I tested seven designs on my Realme Watch 5. **RW5 Design and Ivory Duo are expe
 Share a sketch, a colour palette<br>or the features you’d like to see.<br><br>
 <a href="https://github.com/billyllid/realme-watch-5-watchfaces/issues/new"><strong>Suggest a watch face ↗</strong></a></p>
 
+### RW5 Dot · Interactive beta
+
+All three designs use French weekdays and a 24-hour clock. The gear targets Settings using an unverified shortcut. It may have no effect. These previews use simulated data. On-watch testing is pending.
+
+- **Dot Pulse** displays seconds, heart rate and rings for battery and calories.
+- **Dot Weather** replaces seconds with weather synced from your phone. The preview speeds up the minutes.
+- **Dot Control** shows seconds in digits and a gauge that advances in ten-second steps. Tap the gauge to try the stopwatch or the activity panel for sports.
+
 ### RW5 Design · Beta
 
 The GIFs use sample data. Orbit and Circuit play at an accelerated speed. The orbit paths and planets are decorative. Only the bottom sections of Circuit’s borders show progress. The two shortcuts on each face are experimental.
@@ -180,5 +205,6 @@ If something looks wrong, [open an issue](https://github.com/billyllid/realme-wa
 I’d also love to hear which face you wear most and what you’d change about it.
 
 **Billal** · [@billyllid](https://github.com/billyllid)
+
 
 
