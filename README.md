@@ -29,12 +29,51 @@ Your feedback is always welcome and will help improve future releases.
 
 ## Gallery
 
-I tested seven designs on my Realme Watch 5. **Ivory Duo is a new beta** and still needs on-watch testing.
+I tested seven designs on my Realme Watch 5. **RW5 Design and Ivory Duo are experimental.** The new shortcuts still need testing on the watch.
 
-[Browse the collection](https://billyllid.github.io/realme-watch-5-watchfaces/index.html?v=8-duo#gallery) · [Voir la galerie en français](https://billyllid.github.io/realme-watch-5-watchfaces/fr.html?v=8-duo#gallery)
+[Browse the collection](https://billyllid.github.io/realme-watch-5-watchfaces/index.html?v=15-rw5#gallery) · [Voir la galerie en français](https://billyllid.github.io/realme-watch-5-watchfaces/fr.html?v=15-rw5#gallery)
 
 <table>
 <tr>
+<td align="center" width="33%">
+<strong>RW5 Orbit</strong><br><br>
+<a href="./rw5-orbit.gif"><img src="./rw5-orbit.gif" width="220" alt="Elliptical artwork, a battery ring and seven weekday dots"></a><br><br>
+<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/rw5-orbit.iwf"><strong>↓ Download .iwf</strong></a>
+</td>
+<td align="center" width="33%">
+<strong>RW5 Block</strong><br><br>
+<a href="./rw5-block.gif"><img src="./rw5-block.gif" width="220" alt="Oversized digits and a seconds badge"></a><br><br>
+<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/rw5-block.iwf"><strong>↓ Download .iwf</strong></a>
+</td>
+<td align="center" width="33%">
+<strong>RW5 Eclipse</strong><br><br>
+<a href="./rw5-eclipse.gif"><img src="./rw5-eclipse.gif" width="220" alt="Three time rows beside an orange gradient"></a><br><br>
+<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/rw5-eclipse.iwf"><strong>↓ Download .iwf</strong></a>
+</td>
+</tr>
+<tr>
+<td align="center" width="33%">
+<strong>RW5 Triple Dot</strong><br><br>
+<a href="./rw5-triple-dot.gif"><img src="./rw5-triple-dot.gif" width="220" alt="Three dials show hours, minutes and seconds"></a><br><br>
+<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/rw5-triple-dot.iwf"><strong>↓ Download .iwf</strong></a>
+</td>
+<td align="center" width="33%">
+<strong>RW5 Dot Grid</strong><br><br>
+<a href="./rw5-dot-grid.gif"><img src="./rw5-dot-grid.gif" width="220" alt="Three fixed dots have moving hands"></a><br><br>
+<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/rw5-dot-grid.iwf"><strong>↓ Download .iwf</strong></a>
+</td>
+<td align="center" width="33%">
+<strong>RW5 Circuit</strong><br><br>
+<a href="./rw5-circuit.gif"><img src="./rw5-circuit.gif" width="220" alt="The bottom bars show steps, calories and battery"></a><br><br>
+<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/rw5-circuit.iwf"><strong>↓ Download .iwf</strong></a>
+</td>
+</tr>
+<tr>
+<td align="center" width="33%">
+<strong>RW5 Analogic Dot</strong><br><br>
+<a href="./rw5-analogic-dot.gif"><img src="./rw5-analogic-dot.gif" width="220" alt="Dot-matrix hours and an orange second hand"></a><br><br>
+<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/rw5-analogic-dot.iwf"><strong>↓ Download .iwf</strong></a>
+</td>
 <td align="center" width="33%">
 <strong>Ivory Duo · Beta</strong><br><br>
 <a href="./ivory-duo.gif"><img src="./ivory-duo.gif" width="220" alt="Noir OLED on the left and Ivory on the right, with a red second hand"></a><br><br>
@@ -45,13 +84,13 @@ I tested seven designs on my Realme Watch 5. **Ivory Duo is a new beta** and sti
 <a href="./heritage.gif"><img src="./heritage.gif" width="220" alt="Héritage with an ivory dial and an orange second hand"></a><br><br>
 <a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/heritage.iwf"><strong>↓ Download .iwf</strong></a>
 </td>
+</tr>
+<tr>
 <td align="center" width="33%">
 <strong>Sellerie</strong><br><br>
 <a href="./sellerie.gif"><img src="./sellerie.gif" width="220" alt="Sellerie with stacked white digits on orange leather"></a><br><br>
 <a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/sellerie.iwf"><strong>↓ Download .iwf</strong></a>
 </td>
-</tr>
-<tr>
 <td align="center" width="33%">
 <strong>Tangerine V2</strong><br><br>
 <a href="./tangerine.gif"><img src="./tangerine.gif" width="220" alt="Tangerine V2 with orange hours, date and blinking red dot"></a><br><br>
@@ -62,13 +101,13 @@ I tested seven designs on my Realme Watch 5. **Ivory Duo is a new beta** and sti
 <a href="./neon-shift.gif"><img src="./neon-shift.gif" width="220" alt="Neon Shift with white hours, gray seconds and a lime battery gauge"></a><br><br>
 <a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/neon-shift.iwf"><strong>↓ Download .iwf</strong></a>
 </td>
+</tr>
+<tr>
 <td align="center" width="33%">
 <strong>Pulse V2</strong><br><br>
 <a href="./pulse-v2.gif"><img src="./pulse-v2.gif" width="220" alt="Pulse V2 with a blinking separator, dot-matrix calendar and daily stats"></a><br><br>
 <a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/pulse-v2.iwf"><strong>↓ Download .iwf</strong></a>
 </td>
-</tr>
-<tr>
 <td align="center" width="33%">
 <strong>Azimut S</strong><br><br>
 <a href="./azimut-s.gif"><img src="./azimut-s.gif" width="220" alt="Azimut S with a red instrument panel and an animated seconds hand"></a><br><br>
@@ -79,11 +118,26 @@ I tested seven designs on my Realme Watch 5. **Ivory Duo is a new beta** and sti
 <a href="./classic-maya.gif"><img src="./classic-maya.gif" width="220" alt="Classic Maya with two rotating scales and four corner gauges"></a><br><br>
 <a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/classic-maya.iwf"><strong>↓ Download .iwf</strong></a>
 </td>
-<td align="center" width="33%"><p align="center"><strong>What should I design next?</strong><br><br>
-Share a sketch, a colour palette<br>or the features you’d like to see.<br><br>
-<a href="https://github.com/billyllid/realme-watch-5-watchfaces/issues/new"><strong>Suggest a watch face ↗</strong></a></p></td>
 </tr>
 </table>
+
+<p align="center"><strong>What should I design next?</strong><br><br>
+Share a sketch, a colour palette<br>or the features you’d like to see.<br><br>
+<a href="https://github.com/billyllid/realme-watch-5-watchfaces/issues/new"><strong>Suggest a watch face ↗</strong></a></p>
+
+### RW5 Design · Beta
+
+The GIFs use sample data. Orbit and Circuit play at an accelerated speed. The orbit paths and planets are decorative. Only the bottom sections of Circuit’s borders show progress. The two shortcuts on each face are experimental.
+
+| Model | Display and shortcut locations |
+| --- | --- |
+| Orbit | Elliptical artwork, a battery ring and seven weekday dots. Tap the time for the stopwatch or the stats for sport. |
+| Block | Oversized digits and a seconds badge. Tap the badge for the stopwatch or the stats for sport. |
+| Eclipse | Three time rows beside an orange gradient. Tap seconds for the stopwatch or the stats for sport. |
+| Triple Dot | Three dials show hours, minutes and seconds. Tap the dials for the stopwatch or the stats for sport. |
+| Dot Grid | Three fixed dots have moving hands. Tap the grid for the stopwatch or the stats for sport. |
+| Circuit | The bottom bars show steps, calories and battery. Tap the time for the stopwatch or the stats for sport. |
+| Analogic Dot | Dot-matrix hours and an orange second hand. Tap the centre for the stopwatch or the bottom left for sport. |
 
 ### Preview notes
 
@@ -126,4 +180,5 @@ If something looks wrong, [open an issue](https://github.com/billyllid/realme-wa
 I’d also love to hear which face you wear most and what you’d change about it.
 
 **Billal** · [@billyllid](https://github.com/billyllid)
+
 
