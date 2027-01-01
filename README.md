@@ -37,103 +37,103 @@ I tested seven designs on my Realme Watch 5. **RW5 Design and Ivory Duo are expe
 <tr>
 <td align="center" width="33%">
 <strong>RW5 Dot Pulse · Beta</strong><br><br>
-<a href="./rw5-dot-pulse.gif"><img src="./rw5-dot-pulse.gif" width="220" alt="Matrix time with seconds, heart rate and battery and calorie rings"></a><br><br>
-<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/rw5-dot-pulse.iwf"><strong>↓ Download .iwf</strong></a>
+<a href="./previews/rw5-dot-pulse.gif"><img src="./previews/rw5-dot-pulse.gif" width="220" alt="Matrix time with seconds, heart rate and battery and calorie rings"></a><br><br>
+<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/watchfaces/rw5-dot-pulse.iwf"><strong>↓ Download .iwf</strong></a>
 </td>
 <td align="center" width="33%">
 <strong>RW5 Dot Weather · Beta</strong><br><br>
-<a href="./rw5-dot-weather.gif"><img src="./rw5-dot-weather.gif" width="220" alt="Local weather, time and activity"></a><br><br>
-<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/rw5-dot-weather.iwf"><strong>↓ Download .iwf</strong></a>
+<a href="./previews/rw5-dot-weather.gif"><img src="./previews/rw5-dot-weather.gif" width="220" alt="Local weather, time and activity"></a><br><br>
+<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/watchfaces/rw5-dot-weather.iwf"><strong>↓ Download .iwf</strong></a>
 </td>
 <td align="center" width="33%">
 <strong>RW5 Dot Control · Beta</strong><br><br>
-<a href="./rw5-dot-control.gif"><img src="./rw5-dot-control.gif" width="220" alt="Matrix clock with a ten-second gauge, distance and activity"></a><br><br>
-<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/rw5-dot-control.iwf"><strong>↓ Download .iwf</strong></a>
+<a href="./previews/rw5-dot-control.gif"><img src="./previews/rw5-dot-control.gif" width="220" alt="Matrix clock with a ten-second gauge, distance and activity"></a><br><br>
+<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/watchfaces/rw5-dot-control.iwf"><strong>↓ Download .iwf</strong></a>
 </td>
 </tr>
 <tr>
 <td align="center" width="33%">
 <strong>RW5 Orbit</strong><br><br>
-<a href="./rw5-orbit.gif"><img src="./rw5-orbit.gif" width="220" alt="Elliptical artwork, a battery ring and seven weekday dots"></a><br><br>
-<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/rw5-orbit.iwf"><strong>↓ Download .iwf</strong></a>
+<a href="./previews/rw5-orbit.gif"><img src="./previews/rw5-orbit.gif" width="220" alt="Elliptical artwork, a battery ring and seven weekday dots"></a><br><br>
+<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/watchfaces/rw5-orbit.iwf"><strong>↓ Download .iwf</strong></a>
 </td>
 <td align="center" width="33%">
 <strong>RW5 Block</strong><br><br>
-<a href="./rw5-block.gif"><img src="./rw5-block.gif" width="220" alt="Oversized digits and a seconds badge"></a><br><br>
-<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/rw5-block.iwf"><strong>↓ Download .iwf</strong></a>
+<a href="./previews/rw5-block.gif"><img src="./previews/rw5-block.gif" width="220" alt="Oversized digits and a seconds badge"></a><br><br>
+<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/watchfaces/rw5-block.iwf"><strong>↓ Download .iwf</strong></a>
 </td>
 <td align="center" width="33%">
 <strong>RW5 Eclipse</strong><br><br>
-<a href="./rw5-eclipse.gif"><img src="./rw5-eclipse.gif" width="220" alt="Three time rows beside an orange gradient"></a><br><br>
-<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/rw5-eclipse.iwf"><strong>↓ Download .iwf</strong></a>
+<a href="./previews/rw5-eclipse.gif"><img src="./previews/rw5-eclipse.gif" width="220" alt="Three time rows beside an orange gradient"></a><br><br>
+<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/watchfaces/rw5-eclipse.iwf"><strong>↓ Download .iwf</strong></a>
 </td>
 </tr>
 <tr>
 <td align="center" width="33%">
 <strong>RW5 Triple Dot</strong><br><br>
-<a href="./rw5-triple-dot.gif"><img src="./rw5-triple-dot.gif" width="220" alt="Three dials show hours, minutes and seconds"></a><br><br>
-<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/rw5-triple-dot.iwf"><strong>↓ Download .iwf</strong></a>
+<a href="./previews/rw5-triple-dot.gif"><img src="./previews/rw5-triple-dot.gif" width="220" alt="Three dials show hours, minutes and seconds"></a><br><br>
+<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/watchfaces/rw5-triple-dot.iwf"><strong>↓ Download .iwf</strong></a>
 </td>
 <td align="center" width="33%">
 <strong>RW5 Dot Grid</strong><br><br>
-<a href="./rw5-dot-grid.gif"><img src="./rw5-dot-grid.gif" width="220" alt="Three fixed dots have moving hands"></a><br><br>
-<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/rw5-dot-grid.iwf"><strong>↓ Download .iwf</strong></a>
+<a href="./previews/rw5-dot-grid.gif"><img src="./previews/rw5-dot-grid.gif" width="220" alt="Three fixed dots have moving hands"></a><br><br>
+<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/watchfaces/rw5-dot-grid.iwf"><strong>↓ Download .iwf</strong></a>
 </td>
 <td align="center" width="33%">
 <strong>RW5 Circuit</strong><br><br>
-<a href="./rw5-circuit.gif"><img src="./rw5-circuit.gif" width="220" alt="The bottom bars show steps, calories and battery"></a><br><br>
-<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/rw5-circuit.iwf"><strong>↓ Download .iwf</strong></a>
+<a href="./previews/rw5-circuit.gif"><img src="./previews/rw5-circuit.gif" width="220" alt="The bottom bars show steps, calories and battery"></a><br><br>
+<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/watchfaces/rw5-circuit.iwf"><strong>↓ Download .iwf</strong></a>
 </td>
 </tr>
 <tr>
 <td align="center" width="33%">
 <strong>RW5 Analogic Dot</strong><br><br>
-<a href="./rw5-analogic-dot.gif"><img src="./rw5-analogic-dot.gif" width="220" alt="Dot-matrix hours and an orange second hand"></a><br><br>
-<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/rw5-analogic-dot.iwf"><strong>↓ Download .iwf</strong></a>
+<a href="./previews/rw5-analogic-dot.gif"><img src="./previews/rw5-analogic-dot.gif" width="220" alt="Dot-matrix hours and an orange second hand"></a><br><br>
+<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/watchfaces/rw5-analogic-dot.iwf"><strong>↓ Download .iwf</strong></a>
 </td>
 <td align="center" width="33%">
 <strong>Ivory Duo · Beta</strong><br><br>
-<a href="./ivory-duo.gif"><img src="./ivory-duo.gif" width="220" alt="Noir OLED on the left and Ivory on the right, with a red second hand"></a><br><br>
-<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/noir-oled.iwf"><strong>↓ Noir OLED</strong></a> &nbsp;·&nbsp; <a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/ivory.iwf"><strong>↓ Ivory</strong></a>
+<a href="./previews/ivory-duo.gif"><img src="./previews/ivory-duo.gif" width="220" alt="Noir OLED on the left and Ivory on the right, with a red second hand"></a><br><br>
+<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/watchfaces/noir-oled.iwf"><strong>↓ Noir OLED</strong></a> &nbsp;·&nbsp; <a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/watchfaces/ivory.iwf"><strong>↓ Ivory</strong></a>
 </td>
 <td align="center" width="33%">
 <strong>Héritage</strong><br><br>
-<a href="./heritage.gif"><img src="./heritage.gif" width="220" alt="Héritage with an ivory dial and an orange second hand"></a><br><br>
-<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/heritage.iwf"><strong>↓ Download .iwf</strong></a>
+<a href="./previews/heritage.gif"><img src="./previews/heritage.gif" width="220" alt="Héritage with an ivory dial and an orange second hand"></a><br><br>
+<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/watchfaces/heritage.iwf"><strong>↓ Download .iwf</strong></a>
 </td>
 </tr>
 <tr>
 <td align="center" width="33%">
 <strong>Sellerie</strong><br><br>
-<a href="./sellerie.gif"><img src="./sellerie.gif" width="220" alt="Sellerie with stacked white digits on orange leather"></a><br><br>
-<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/sellerie.iwf"><strong>↓ Download .iwf</strong></a>
+<a href="./previews/sellerie.gif"><img src="./previews/sellerie.gif" width="220" alt="Sellerie with stacked white digits on orange leather"></a><br><br>
+<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/watchfaces/sellerie.iwf"><strong>↓ Download .iwf</strong></a>
 </td>
 <td align="center" width="33%">
 <strong>Tangerine V2</strong><br><br>
-<a href="./tangerine.gif"><img src="./tangerine.gif" width="220" alt="Tangerine V2 with orange hours, date and blinking red dot"></a><br><br>
-<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/tangerine.iwf"><strong>↓ Download .iwf</strong></a>
+<a href="./previews/tangerine.gif"><img src="./previews/tangerine.gif" width="220" alt="Tangerine V2 with orange hours, date and blinking red dot"></a><br><br>
+<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/watchfaces/tangerine.iwf"><strong>↓ Download .iwf</strong></a>
 </td>
 <td align="center" width="33%">
 <strong>Neon Shift</strong><br><br>
-<a href="./neon-shift.gif"><img src="./neon-shift.gif" width="220" alt="Neon Shift with white hours, gray seconds and a lime battery gauge"></a><br><br>
-<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/neon-shift.iwf"><strong>↓ Download .iwf</strong></a>
+<a href="./previews/neon-shift.gif"><img src="./previews/neon-shift.gif" width="220" alt="Neon Shift with white hours, gray seconds and a lime battery gauge"></a><br><br>
+<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/watchfaces/neon-shift.iwf"><strong>↓ Download .iwf</strong></a>
 </td>
 </tr>
 <tr>
 <td align="center" width="33%">
 <strong>Pulse V2</strong><br><br>
-<a href="./pulse-v2.gif"><img src="./pulse-v2.gif" width="220" alt="Pulse V2 with a blinking separator, dot-matrix calendar and daily stats"></a><br><br>
-<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/pulse-v2.iwf"><strong>↓ Download .iwf</strong></a>
+<a href="./previews/pulse-v2.gif"><img src="./previews/pulse-v2.gif" width="220" alt="Pulse V2 with a blinking separator, dot-matrix calendar and daily stats"></a><br><br>
+<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/watchfaces/pulse-v2.iwf"><strong>↓ Download .iwf</strong></a>
 </td>
 <td align="center" width="33%">
 <strong>Azimut S</strong><br><br>
-<a href="./azimut-s.gif"><img src="./azimut-s.gif" width="220" alt="Azimut S with a red instrument panel and an animated seconds hand"></a><br><br>
-<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/azimut-s.iwf"><strong>↓ Download .iwf</strong></a>
+<a href="./previews/azimut-s.gif"><img src="./previews/azimut-s.gif" width="220" alt="Azimut S with a red instrument panel and an animated seconds hand"></a><br><br>
+<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/watchfaces/azimut-s.iwf"><strong>↓ Download .iwf</strong></a>
 </td>
 <td align="center" width="33%">
 <strong>Classic Maya</strong><br><br>
-<a href="./classic-maya.gif"><img src="./classic-maya.gif" width="220" alt="Classic Maya with two rotating scales and four corner gauges"></a><br><br>
-<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/classic-maya.iwf"><strong>↓ Download .iwf</strong></a>
+<a href="./previews/classic-maya.gif"><img src="./previews/classic-maya.gif" width="220" alt="Classic Maya with two rotating scales and four corner gauges"></a><br><br>
+<a href="https://raw.githubusercontent.com/billyllid/realme-watch-5-watchfaces/main/watchfaces/classic-maya.iwf"><strong>↓ Download .iwf</strong></a>
 </td>
 </tr>
 </table>
